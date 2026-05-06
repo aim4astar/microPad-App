@@ -66,3 +66,5 @@ This project was originally developed as a group project by:
 - Olurotimi Olugbemi
 
 I have since continued development independently in this repository.
+
+Original repository: https://github.com/dylan-berndt/microPad-App.git
