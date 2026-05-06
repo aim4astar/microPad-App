@@ -55,3 +55,14 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 - Developed for the analysis of microfluidic Paper-based Analytical Devices.
 - Built using the OpenCV open-source library.
 - Error reporting powered by Firebase Crashlytics.
+
+## Credits
+
+This project was originally developed as a group project by:
+- Keshav Mishra
+- Dylan Berndt
+- Joshua Borthick
+- Tri Phung
+- Olurotimi Olugbemi
+
+I have since continued development independently in this repository.
